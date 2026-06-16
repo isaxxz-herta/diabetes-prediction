@@ -7,6 +7,6 @@ __pycache__/
 *.sqlite3
 *.log
 *.pdf
-models/champion_model.pkl
+models/*.pkl
 .DS_Store
 Thumbs.db
