@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+*.pdf
+models/champion_model.pkl
+.DS_Store
+Thumbs.db
